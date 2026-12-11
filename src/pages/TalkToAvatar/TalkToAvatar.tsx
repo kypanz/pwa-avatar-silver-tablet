@@ -480,6 +480,11 @@ export default function TalkToAvatar() {
             alt="Secretaría de Estado de Digitalización e IA"
             className="h-10 object-contain"
           />
+          <img
+            src="/logos/Gaia-X_Logo.svg"
+            alt="Gaia-X"
+            className="h-10 object-contain"
+          />
         </div>
       </div>
 
